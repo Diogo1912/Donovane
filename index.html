@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Donovane Labar - Étudiant passionné par les sciences et les mathématiques">
+    <meta name="keywords" content="Donovane Labar, portfolio, étudiant, sciences, mathématiques, Luxembourg">
+    <title>Donovane Labar - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>Donovane Labar</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#accueil" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#a-propos" class="nav-link">À Propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experiences" class="nav-link">Expériences</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#competences" class="nav-link">Compétences</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <!-- Floating Sushi -->
+        <div class="floating-sushi-hero">
+            <img src="nigiri.png" alt="Floating Nigiri" class="hero-nigiri">
+            <img src="maki.png" alt="Floating Maki" class="hero-maki">
+            <img src="nigiri.png" alt="Floating Nigiri 2" class="hero-nigiri-2">
+            <img src="maki.png" alt="Floating Maki 2" class="hero-maki-2">
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Bonjour, je suis <span class="highlight">Donovane</span>
+                    </h1>
+                    <p class="hero-subtitle">Étudiant passionné par les sciences et les mathématiques</p>
+                    <p class="hero-description">
+                        Actuellement en dernière année de lycée à l'École Internationale de Differdange, 
+                        je me spécialise dans l'enseignement et le partage de connaissances scientifiques.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Me Contacter</a>
+                        <a href="#a-propos" class="btn btn-secondary">En Savoir Plus</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="WhatsApp Image 2024-05-27 at 22.05.39.jpeg" alt="Photo de Donovane Labar" class="profile-image">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#a-propos" class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="a-propos" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">À Propos de Moi</h2>
+                <p class="section-subtitle">Découvrez mon parcours et mes passions</p>
+            </div>
+            
+            <div class="bento-grid">
+                <!-- Personal Info Card -->
+                <div class="bento-card bento-large">
+                    <div class="bento-content">
+                        <div class="bento-header">
+                            <div class="bento-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>Qui suis-je ?</h3>
+                        </div>
+                        <div class="bento-body">
+                            <p class="intro-text">
+                                Étudiant passionné de 18 ans, je suis actuellement en dernière année de lycée 
+                                à l'École Internationale de Differdange. Ma passion pour les sciences et les 
+                                mathématiques me pousse à partager mes connaissances en tant que professeur 
+                                de rattrapage.
+                            </p>
+                            <div class="personal-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">18</span>
+                                    <span class="stat-label">ans</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">7</span>
+                                    <span class="stat-label">années d'études</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">3</span>
+                                    <span class="stat-label">langues</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Location Card -->
+                <div class="bento-card bento-medium">
+                    <div class="bento-content">
+                        <div class="bento-header">
+                            <div class="bento-icon location-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h3>Localisation</h3>
+                        </div>
+                        <div class="bento-body">
+                            <div class="location-info">
+                                <div class="location-item">
+                                    <i class="fas fa-home"></i>
+                                    <span>Belvaux, Luxembourg</span>
+                                </div>
+                                <div class="location-item">
+                                    <i class="fas fa-flag"></i>
+                                    <span>Nationalité Belge</span>
+                                </div>
+                                <div class="location-item">
+                                    <i class="fas fa-birthday-cake"></i>
+                                    <span>16 Novembre 2005</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Card -->
+                <div class="bento-card bento-tall">
+                    <div class="bento-content">
+                        <div class="bento-header">
+                            <div class="bento-icon education-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>Formation</h3>
+                        </div>
+                        <div class="bento-body">
+                            <div class="education-timeline">
+                                <div class="timeline-item active">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h4>École Internationale de Differdange</h4>
+                                        <p class="timeline-period">2017 - 2025</p>
+                                        <p class="timeline-status">Baccalauréat Européen</p>
+                                        <div class="timeline-badge">En cours</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages Card -->
+                <div class="bento-card bento-wide">
+                    <div class="bento-content">
+                        <div class="bento-header">
+                            <div class="bento-icon languages-icon">
+                                <i class="fas fa-language"></i>
+                            </div>
+                            <h3>Compétences Linguistiques</h3>
+                        </div>
+                        <div class="bento-body">
+                            <div class="languages-grid">
+                                <div class="language-card native">
+                                    <div class="language-flag">🇫🇷</div>
+                                    <div class="language-info">
+                                        <h4>Français</h4>
+                                        <p>Langue maternelle</p>
+                                        <div class="language-progress">
+                                            <div class="progress-bar" data-level="100"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="language-card fluent">
+                                    <div class="language-flag">🇬🇧</div>
+                                    <div class="language-info">
+                                        <h4>Anglais</h4>
+                                        <p>Courant</p>
+                                        <div class="language-progress">
+                                            <div class="progress-bar" data-level="85"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="language-card beginner">
+                                    <div class="language-flag">🇱🇺</div>
+                                    <div class="language-info">
+                                        <h4>Luxembourgeois</h4>
+                                        <p>Niveau A1</p>
+                                        <div class="language-progress">
+                                            <div class="progress-bar" data-level="25"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills Summary Card -->
+                <div class="bento-card bento-square">
+                    <div class="bento-content">
+                        <div class="bento-header">
+                            <div class="bento-icon skills-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h3>Qualités</h3>
+                        </div>
+                        <div class="bento-body">
+                            <div class="skills-tags">
+                                <span class="skill-tag">Autonome</span>
+                                <span class="skill-tag">Gestion du stress</span>
+                                <span class="skill-tag">Adaptable</span>
+                                <span class="skill-tag">Esprit d'équipe</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Passion Card -->
+                <div class="bento-card bento-medium passion-card">
+                    <div class="bento-content">
+                        <div class="bento-header">
+                            <div class="bento-icon passion-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h3>Ma Passion</h3>
+                        </div>
+                        <div class="bento-body">
+                            <div class="passion-content">
+                                <div class="passion-icon-large">
+                                    <i class="fas fa-calculator"></i>
+                                </div>
+                                <p>Sciences & Mathématiques</p>
+                                <small>Enseigner et partager mes connaissances</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experiences" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mes Expériences</h2>
+                <p class="section-subtitle">Un aperçu de mon parcours professionnel et extrascolaire</p>
+            </div>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="card-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Professeur de Rattrapage</h3>
+                        <p class="card-category">Extrascolaire</p>
+                        <p class="card-description">
+                            Professeur de rattrapage scolaire en sciences et en mathématiques, 
+                            aidant les élèves à améliorer leurs compétences et leur compréhension.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="card-icon">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Ingénieur Son</h3>
+                        <p class="card-category">Technique</p>
+                        <p class="card-description">
+                            Ingénieur son pour une église, gérant l'équipement audio 
+                            et assurant la qualité sonore des services religieux.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="card-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Représentant Sportif</h3>
+                        <p class="card-category">Leadership</p>
+                        <p class="card-description">
+                            Représentant de mon lycée à des événements sportifs, 
+                            démontrant mes qualités de leadership et d'esprit d'équipe.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="card-icon">
+                        <i class="fas fa-theater-masks"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Vainqueur de Concours</h3>
+                        <p class="card-category">Créatif</p>
+                        <p class="card-description">
+                            Vainqueur d'un concours de théâtre, mettant en valeur 
+                            mes talents artistiques et ma capacité à performer.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="competences" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mes Compétences</h2>
+                <p class="section-subtitle">Les qualités qui me définissent</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>Autonomie</h3>
+                    <p>Capacité à travailler de manière indépendante et à prendre des initiatives.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Gestion du Stress</h3>
+                    <p>Bonne gestion du stress dans les situations difficiles et sous pression.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>Capacité d'Adaptation</h3>
+                    <p>Facilité à m'adapter aux nouvelles situations et environnements.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Esprit d'Équipe</h3>
+                    <p>Excellent travail en équipe et capacité à collaborer efficacement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interets" class="interests">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Centres d'Intérêts</h2>
+                <p class="section-subtitle">Ce qui me passionne en dehors des études</p>
+            </div>
+            <div class="interests-grid">
+                <div class="interest-item">
+                    <div class="interest-icon">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <h3>Football</h3>
+                </div>
+                <div class="interest-item">
+                    <div class="interest-icon">
+                        <i class="fas fa-volleyball-ball"></i>
+                    </div>
+                    <h3>Volley-ball</h3>
+                </div>
+                <div class="interest-item">
+                    <div class="interest-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Lecture</h3>
+                </div>
+                <div class="interest-item">
+                    <div class="interest-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>TP en Physique</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Me Contacter</h2>
+                <p class="section-subtitle">N'hésitez pas à me contacter pour toute collaboration</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:donovanelabar@gmail.com">donovanelabar@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Téléphone</h3>
+                            <a href="tel:+352691220240">+352 691 220 240</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Adresse</h3>
+                            <p>82 rue de l'électricité<br>L-4444 Belvaux, Luxembourg</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Envoyer le Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Donovane Labar. Tous droits réservés.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#accueil">Retour en haut</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
